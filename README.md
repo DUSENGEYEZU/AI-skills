@@ -92,4 +92,3 @@ claude.ai connectors (Figma, Canva, Slack, Notion, etc.) are account-level: re-e
 
 - Skills that overlap by name overwrite each other (two `polars` skills cannot coexist).
 - Some skills were rated medium/high risk by the installer scan (`colab-operator`, `docker-compose-patterns`, `nestjs-production`, `nestjs-auth`, `pandas-pro`, `postman`, `polars`): read them before use.
-- Preferences kept outside this repo: use `agent-browser` as the default browser tool; keep standard secrets out of notes.
