@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+# Reinstall all skills from the skills ecosystem (https://skills.sh). Review a skill before relying on it:
+# skills are third-party instructions that run with your agent's permissions.
+set -u
+SKILLS=(
+  "vercel-labs/agent-browser@agent-browser"
+  "angular/skills@angular-developer"
+  "angular/skills@angular-new-app"
+  "analogjs/angular-skills@angular-testing"
+  "petrkindlmann/qa-skills@api-testing"
+  "usestrix/strix@application-security-testing"
+  "googlecolab/google-colab-cli@colab-operator"
+  "dart-lang/skills@dart-add-unit-test"
+  "dart-lang/skills@dart-fix-runtime-errors"
+  "Leonxlnx/taste-skill@design-taste-frontend"
+  "Jeffallan/claude-skills@devops-engineer"
+  "vintasoftware/django-ai-plugins@django-expert"
+  "affaan-m/ecc@django-patterns"
+  "affaan-m/ecc@django-security"
+  "docker/skills@docker-compose-patterns"
+  "vercel-labs/skills@find-skills"
+  "mindrally/skills@flask-python"
+  "flutter/agent-plugins@flutter-apply-architecture-best-practices"
+  "flutter/agent-plugins@flutter-build-responsive-layout"
+  "flutter/agent-plugins@flutter-fix-layout-issues"
+  "github/awesome-copilot@java-junit"
+  "github/awesome-copilot@java-springboot"
+  "openai/skills@jupyter-notebook"
+  "zc277584121/marketing-skills@jupyter-notebook-writing"
+  "Mindrally/skills@machine-learning"
+  "anthropics/skills@mcp-builder"
+  "microsoft/azure-skills@microsoft-foundry"
+  "github/awesome-copilot@multi-stage-dockerfile"
+  "planetscale/database-skills@mysql"
+  "nestjs/agent-skills@nestjs"
+  "nestjs/agent-skills@nestjs-auth"
+  "Kadajett/agent-nestjs-skills@nestjs-best-practices"
+  "nestjs/agent-skills@nestjs-data"
+  "nestjs/agent-skills@nestjs-feature"
+  "nestjs/agent-skills@nestjs-production"
+  "nestjs/agent-skills@nestjs-testing"
+  "Jeffallan/claude-skills@pandas-pro"
+  "polars-inc/skills@polars"
+  "Postman-Devrel/agent-skills@postman"
+  "wshobson/agents@python-testing-patterns"
+  "github/awesome-copilot@secret-scanning"
+  "affaan-m/ecc@springboot-patterns"
+  "affaan-m/ecc@springboot-security"
+  "hardikpandya/stop-slop@stop-slop"
+  "supabase/agent-skills@supabase-postgres-best-practices"
+  "vercel-labs/agent-skills@web-design-guidelines"
+)
+for s in "${SKILLS[@]}"; do
+  echo "== $s"; npx skills add "$s" -g -y || echo "FAILED: $s"
+done
+# Link into Claude Code if the installer did not (only needed for skills missing in ~/.claude/skills):
+for d in ~/.agents/skills/*/; do n=$(basename "$d"); [ -e ~/.claude/skills/$n ] || ln -s "$d" ~/.claude/skills/$n; done
