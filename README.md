@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-05.
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-05 (security skills added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (46, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (49, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -55,7 +55,9 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `nestjs-feature` | [nestjs/agent-skills](https://github.com/nestjs/agent-skills) |
 | `nestjs-production` | [nestjs/agent-skills](https://github.com/nestjs/agent-skills) |
 | `nestjs-testing` | [nestjs/agent-skills](https://github.com/nestjs/agent-skills) |
+| `owasp-top-10-testing` | [usestrix/strix](https://github.com/usestrix/strix) |
 | `pandas-pro` | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) |
+| `penetration-testing-with-strix` | [usestrix/strix](https://github.com/usestrix/strix) |
 | `polars` | [polars-inc/skills](https://github.com/polars-inc/skills) |
 | `postman` | [Postman-Devrel/agent-skills](https://github.com/Postman-Devrel/agent-skills) |
 | `python-testing-patterns` | [wshobson/agents](https://github.com/wshobson/agents) |
@@ -63,6 +65,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `springboot-patterns` | [affaan-m/ecc](https://github.com/affaan-m/ecc) |
 | `springboot-security` | [affaan-m/ecc](https://github.com/affaan-m/ecc) |
 | `stop-slop` | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) |
+| `stride-threat-modeling` | [securityskills/skills](https://github.com/securityskills/skills) |
 | `supabase-postgres-best-practices` | [supabase/agent-skills](https://github.com/supabase/agent-skills) |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 
@@ -91,4 +94,4 @@ claude.ai connectors (Figma, Canva, Slack, Notion, etc.) are account-level: re-e
 ## Notes
 
 - Skills that overlap by name overwrite each other (two `polars` skills cannot coexist).
-- Some skills were rated medium/high risk by the installer scan (`colab-operator`, `docker-compose-patterns`, `nestjs-production`, `nestjs-auth`, `pandas-pro`, `postman`, `polars`): read them before use.
+- Some skills were rated medium/high risk by the installer scan (`colab-operator`, `docker-compose-patterns`, `nestjs-production`, `nestjs-auth`, `pandas-pro`, `postman`, `polars`): read them before use. `penetration-testing-with-strix` is an active attack tool (High Risk in the installer scan): only run it on systems you own, with a testing copy and a spending cap, and never use its cloud mode with sensitive source code.

@@ -39,7 +39,9 @@ SKILLS=(
   "nestjs/agent-skills@nestjs-feature"
   "nestjs/agent-skills@nestjs-production"
   "nestjs/agent-skills@nestjs-testing"
+  "usestrix/strix@owasp-top-10-testing"
   "Jeffallan/claude-skills@pandas-pro"
+  "usestrix/strix@penetration-testing-with-strix"
   "polars-inc/skills@polars"
   "Postman-Devrel/agent-skills@postman"
   "wshobson/agents@python-testing-patterns"
@@ -47,6 +49,7 @@ SKILLS=(
   "affaan-m/ecc@springboot-patterns"
   "affaan-m/ecc@springboot-security"
   "hardikpandya/stop-slop@stop-slop"
+  "securityskills/skills@stride-threat-modeling"
   "supabase/agent-skills@supabase-postgres-best-practices"
   "vercel-labs/agent-skills@web-design-guidelines"
 )
