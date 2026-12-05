@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-05 (AI/LLM skills added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-05 (blockchain skills added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (53, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (55, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -34,6 +34,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `django-patterns` | [affaan-m/ecc](https://github.com/affaan-m/ecc) |
 | `django-security` | [affaan-m/ecc](https://github.com/affaan-m/ecc) |
 | `docker-compose-patterns` | [docker/skills](https://github.com/docker/skills) |
+| `entry-point-analyzer` | [trailofbits/skills](https://github.com/trailofbits/skills) |
 | `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) |
 | `flask-python` | [mindrally/skills](https://github.com/mindrally/skills) |
 | `flutter-apply-architecture-best-practices` | [flutter/agent-plugins](https://github.com/flutter/agent-plugins) |
@@ -66,6 +67,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `python-testing-patterns` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `rag-implementation` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `secret-scanning` | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
+| `solidity-security` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `springboot-patterns` | [affaan-m/ecc](https://github.com/affaan-m/ecc) |
 | `springboot-security` | [affaan-m/ecc](https://github.com/affaan-m/ecc) |
 | `stop-slop` | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) |
