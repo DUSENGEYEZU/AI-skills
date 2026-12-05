@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-05 (blockchain skills added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-05 (TypeScript, data-viz, dependency-audit, nginx skills added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (55, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (59, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -28,6 +28,8 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `colab-operator` | [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) |
 | `dart-add-unit-test` | [dart-lang/skills](https://github.com/dart-lang/skills) |
 | `dart-fix-runtime-errors` | [dart-lang/skills](https://github.com/dart-lang/skills) |
+| `data-visualization` | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) |
+| `dependency-audit` | [briiirussell/cybersecurity-skills](https://github.com/briiirussell/cybersecurity-skills) |
 | `design-taste-frontend` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) |
 | `devops-engineer` | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) |
 | `django-expert` | [vintasoftware/django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) |
@@ -58,6 +60,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `nestjs-feature` | [nestjs/agent-skills](https://github.com/nestjs/agent-skills) |
 | `nestjs-production` | [nestjs/agent-skills](https://github.com/nestjs/agent-skills) |
 | `nestjs-testing` | [nestjs/agent-skills](https://github.com/nestjs/agent-skills) |
+| `nginx-configuration` | [aj-geddes/useful-ai-prompts](https://github.com/aj-geddes/useful-ai-prompts) |
 | `owasp-top-10-testing` | [usestrix/strix](https://github.com/usestrix/strix) |
 | `pandas-pro` | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) |
 | `penetration-testing-with-strix` | [usestrix/strix](https://github.com/usestrix/strix) |
@@ -73,6 +76,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `stop-slop` | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) |
 | `stride-threat-modeling` | [securityskills/skills](https://github.com/securityskills/skills) |
 | `supabase-postgres-best-practices` | [supabase/agent-skills](https://github.com/supabase/agent-skills) |
+| `typescript-advanced-types` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 
 ## MCP servers (user scope)

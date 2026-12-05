@@ -12,6 +12,8 @@ SKILLS=(
   "googlecolab/google-colab-cli@colab-operator"
   "dart-lang/skills@dart-add-unit-test"
   "dart-lang/skills@dart-fix-runtime-errors"
+  "anthropics/knowledge-work-plugins@data-visualization"
+  "briiirussell/cybersecurity-skills@dependency-audit"
   "Leonxlnx/taste-skill@design-taste-frontend"
   "Jeffallan/claude-skills@devops-engineer"
   "vintasoftware/django-ai-plugins@django-expert"
@@ -42,6 +44,7 @@ SKILLS=(
   "nestjs/agent-skills@nestjs-feature"
   "nestjs/agent-skills@nestjs-production"
   "nestjs/agent-skills@nestjs-testing"
+  "aj-geddes/useful-ai-prompts@nginx-configuration"
   "usestrix/strix@owasp-top-10-testing"
   "Jeffallan/claude-skills@pandas-pro"
   "usestrix/strix@penetration-testing-with-strix"
@@ -57,6 +60,7 @@ SKILLS=(
   "hardikpandya/stop-slop@stop-slop"
   "securityskills/skills@stride-threat-modeling"
   "supabase/agent-skills@supabase-postgres-best-practices"
+  "wshobson/agents@typescript-advanced-types"
   "vercel-labs/agent-skills@web-design-guidelines"
 )
 for s in "${SKILLS[@]}"; do
