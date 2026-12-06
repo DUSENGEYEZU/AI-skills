@@ -26,6 +26,8 @@ SKILLS=(
   "flutter/agent-plugins@flutter-apply-architecture-best-practices"
   "flutter/agent-plugins@flutter-build-responsive-layout"
   "flutter/agent-plugins@flutter-fix-layout-issues"
+  "github/awesome-copilot@github-actions-hardening"
+  "wshobson/agents@github-actions-templates"
   "github/awesome-copilot@java-junit"
   "github/awesome-copilot@java-springboot"
   "openai/skills@jupyter-notebook"

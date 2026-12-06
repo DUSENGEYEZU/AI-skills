@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-05 (TypeScript, data-viz, dependency-audit, nginx skills added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (GitHub Actions skills added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (59, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (61, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -42,6 +42,8 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `flutter-apply-architecture-best-practices` | [flutter/agent-plugins](https://github.com/flutter/agent-plugins) |
 | `flutter-build-responsive-layout` | [flutter/agent-plugins](https://github.com/flutter/agent-plugins) |
 | `flutter-fix-layout-issues` | [flutter/agent-plugins](https://github.com/flutter/agent-plugins) |
+| `github-actions-hardening` | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
+| `github-actions-templates` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `java-junit` | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
 | `java-springboot` | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
 | `jupyter-notebook` | [openai/skills](https://github.com/openai/skills) |
