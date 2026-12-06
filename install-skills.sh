@@ -63,6 +63,7 @@ SKILLS=(
   "wshobson/agents@prompt-engineering-patterns"
   "wshobson/agents@python-testing-patterns"
   "wshobson/agents@rag-implementation"
+  "wondelai/skills@refactoring-patterns"
   "github/awesome-copilot@secret-scanning"
   "wshobson/agents@solidity-security"
   "affaan-m/ecc@springboot-patterns"
@@ -72,6 +73,7 @@ SKILLS=(
   "supabase/agent-skills@supabase-postgres-best-practices"
   "wshobson/agents@typescript-advanced-types"
   "vercel-labs/agent-skills@web-design-guidelines"
+  "wondelai/skills@working-with-legacy-code"
 )
 for s in "${SKILLS[@]}"; do
   echo "== $s"; npx skills add "$s" -g -y || echo "FAILED: $s"

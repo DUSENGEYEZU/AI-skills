@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (testing skills added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (refactoring skills added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (69, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (71, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -79,6 +79,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `prompt-engineering-patterns` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `python-testing-patterns` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `rag-implementation` | [wshobson/agents](https://github.com/wshobson/agents) |
+| `refactoring-patterns` | [wondelai/skills](https://github.com/wondelai/skills) |
 | `secret-scanning` | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
 | `solidity-security` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `springboot-patterns` | [affaan-m/ecc](https://github.com/affaan-m/ecc) |
@@ -88,6 +89,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `supabase-postgres-best-practices` | [supabase/agent-skills](https://github.com/supabase/agent-skills) |
 | `typescript-advanced-types` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
+| `working-with-legacy-code` | [wondelai/skills](https://github.com/wondelai/skills) |
 
 ## MCP servers (user scope)
 
