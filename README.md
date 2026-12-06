@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (networking skills added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (monitoring and log-analysis skills added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (65, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (67, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -53,9 +53,11 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `linux-networking` | [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) |
 | `llm-evaluation` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `llm-security` | [semgrep/skills](https://github.com/semgrep/skills) |
+| `log-analysis` | [aj-geddes/useful-ai-prompts](https://github.com/aj-geddes/useful-ai-prompts) |
 | `machine-learning` | [Mindrally/skills](https://github.com/Mindrally/skills) |
 | `mcp-builder` | [anthropics/skills](https://github.com/anthropics/skills) |
 | `microsoft-foundry` | [microsoft/azure-skills](https://github.com/microsoft/azure-skills) |
+| `monitoring-expert` | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) |
 | `multi-stage-dockerfile` | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
 | `mysql` | [planetscale/database-skills](https://github.com/planetscale/database-skills) |
 | `nestjs` | [nestjs/agent-skills](https://github.com/nestjs/agent-skills) |
