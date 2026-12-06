@@ -7,3 +7,4 @@ claude mcp add --scope user glyph -- npx -y glyph-mcp
 claude mcp add --scope user --transport http context7 https://mcp.context7.com/mcp
 claude mcp add --scope user sketchup -- uvx sketchup-mcp2
 claude mcp add --scope user dart -- dart mcp-server
+claude mcp add --scope user blender -- uvx blender-mcp

@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (c4-architecture added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (PRD, Blender skills and MCP added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (75, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (78, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -26,6 +26,8 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `angular-testing` | [analogjs/angular-skills](https://github.com/analogjs/angular-skills) |
 | `api-testing` | [petrkindlmann/qa-skills](https://github.com/petrkindlmann/qa-skills) |
 | `application-security-testing` | [usestrix/strix](https://github.com/usestrix/strix) |
+| `blender-modeling` | [RobLe3/cc-blender-skill](https://github.com/RobLe3/cc-blender-skill) |
+| `breakdown-epic-pm` | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
 | `c4-architecture` | [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) |
 | `colab-operator` | [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) |
 | `dart-add-unit-test` | [dart-lang/skills](https://github.com/dart-lang/skills) |
@@ -79,6 +81,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `penetration-testing-with-strix` | [usestrix/strix](https://github.com/usestrix/strix) |
 | `polars` | [polars-inc/skills](https://github.com/polars-inc/skills) |
 | `postman` | [Postman-Devrel/agent-skills](https://github.com/Postman-Devrel/agent-skills) |
+| `prd` | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
 | `prompt-engineering-patterns` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `python-testing-patterns` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `rag-implementation` | [wshobson/agents](https://github.com/wshobson/agents) |
@@ -103,6 +106,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | glyph | `npx -y glyph-mcp` |
 | context7 | HTTP `https://mcp.context7.com/mcp` |
 | sketchup | `uvx sketchup-mcp2` (needs SketchUp + its extension running) |
+| blender | `uvx blender-mcp` (needs Blender + the blender-mcp addon connected) |
 | dart | `dart mcp-server` (needs Dart 3.9+ via `flutter upgrade`) |
 
 claude.ai connectors (Figma, Canva, Slack, Notion, etc.) are account-level: re-enable them in claude.ai settings.
