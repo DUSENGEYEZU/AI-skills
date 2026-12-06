@@ -10,6 +10,7 @@ SKILLS=(
   "analogjs/angular-skills@angular-testing"
   "petrkindlmann/qa-skills@api-testing"
   "usestrix/strix@application-security-testing"
+  "softaworks/agent-toolkit@c4-architecture"
   "googlecolab/google-colab-cli@colab-operator"
   "dart-lang/skills@dart-add-unit-test"
   "dart-lang/skills@dart-fix-runtime-errors"

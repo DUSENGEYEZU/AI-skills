@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (technical-writing added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (c4-architecture added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (74, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (75, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -26,6 +26,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `angular-testing` | [analogjs/angular-skills](https://github.com/analogjs/angular-skills) |
 | `api-testing` | [petrkindlmann/qa-skills](https://github.com/petrkindlmann/qa-skills) |
 | `application-security-testing` | [usestrix/strix](https://github.com/usestrix/strix) |
+| `c4-architecture` | [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) |
 | `colab-operator` | [googlecolab/google-colab-cli](https://github.com/googlecolab/google-colab-cli) |
 | `dart-add-unit-test` | [dart-lang/skills](https://github.com/dart-lang/skills) |
 | `dart-fix-runtime-errors` | [dart-lang/skills](https://github.com/dart-lang/skills) |
