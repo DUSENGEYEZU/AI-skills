@@ -73,6 +73,7 @@ SKILLS=(
   "hardikpandya/stop-slop@stop-slop"
   "securityskills/skills@stride-threat-modeling"
   "supabase/agent-skills@supabase-postgres-best-practices"
+  "riekelt/technical-writer@technical-writing"
   "wshobson/agents@typescript-advanced-types"
   "vercel-labs/agent-skills@web-design-guidelines"
   "wondelai/skills@working-with-legacy-code"

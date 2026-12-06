@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (documentation skills added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (technical-writing added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (73, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (74, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -89,6 +89,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `stop-slop` | [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) |
 | `stride-threat-modeling` | [securityskills/skills](https://github.com/securityskills/skills) |
 | `supabase-postgres-best-practices` | [supabase/agent-skills](https://github.com/supabase/agent-skills) |
+| `technical-writing` | [riekelt/technical-writer](https://github.com/riekelt/technical-writer) |
 | `typescript-advanced-types` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | `working-with-legacy-code` | [wondelai/skills](https://github.com/wondelai/skills) |
