@@ -3,6 +3,7 @@
 # skills are third-party instructions that run with your agent's permissions.
 set -u
 SKILLS=(
+  "ancoleman/ai-design-components@administering-linux"
   "vercel-labs/agent-browser@agent-browser"
   "angular/skills@angular-developer"
   "angular/skills@angular-new-app"
@@ -32,6 +33,7 @@ SKILLS=(
   "github/awesome-copilot@java-springboot"
   "openai/skills@jupyter-notebook"
   "zc277584121/marketing-skills@jupyter-notebook-writing"
+  "BagelHole/DevOps-Security-Agent-Skills@linux-hardening"
   "wshobson/agents@llm-evaluation"
   "semgrep/skills@llm-security"
   "Mindrally/skills@machine-learning"

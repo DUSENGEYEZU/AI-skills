@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (GitHub Actions skills added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (Linux admin skills added).
 
 ## Restore
 
@@ -15,10 +15,11 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (61, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (63, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
+| `administering-linux` | [ancoleman/ai-design-components](https://github.com/ancoleman/ai-design-components) |
 | `agent-browser` | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) |
 | `angular-developer` | [angular/skills](https://github.com/angular/skills) |
 | `angular-new-app` | [angular/skills](https://github.com/angular/skills) |
@@ -48,6 +49,7 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `java-springboot` | [github/awesome-copilot](https://github.com/github/awesome-copilot) |
 | `jupyter-notebook` | [openai/skills](https://github.com/openai/skills) |
 | `jupyter-notebook-writing` | [zc277584121/marketing-skills](https://github.com/zc277584121/marketing-skills) |
+| `linux-hardening` | [BagelHole/DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills) |
 | `llm-evaluation` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `llm-security` | [semgrep/skills](https://github.com/semgrep/skills) |
 | `machine-learning` | [Mindrally/skills](https://github.com/Mindrally/skills) |
