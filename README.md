@@ -1,6 +1,6 @@
 # AI-skills: my Claude Code setup
 
-Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (refactoring skills added).
+Manifest to rebuild my Claude Code environment on a new machine. **No passwords, tokens or API keys are stored here.** Updated 2026-12-06 (documentation skills added).
 
 ## Restore
 
@@ -15,7 +15,7 @@ bash restore-plugins.sh
 
 Read each script first. Skills and MCP servers are third-party code. After install, sign in again to any service that needs it (Postman, Google Colab, claude.ai connectors); those credentials are not in this repo.
 
-## Skills (71, installed with `npx skills add <source>@<skill> -g -y`)
+## Skills (73, installed with `npx skills add <source>@<skill> -g -y`)
 
 | Skill | Source |
 |---|---|
@@ -36,7 +36,9 @@ Read each script first. Skills and MCP servers are third-party code. After insta
 | `django-expert` | [vintasoftware/django-ai-plugins](https://github.com/vintasoftware/django-ai-plugins) |
 | `django-patterns` | [affaan-m/ecc](https://github.com/affaan-m/ecc) |
 | `django-security` | [affaan-m/ecc](https://github.com/affaan-m/ecc) |
+| `doc-coauthoring` | [anthropics/skills](https://github.com/anthropics/skills) |
 | `docker-compose-patterns` | [docker/skills](https://github.com/docker/skills) |
+| `documenting-legacy-codebases` | [riekelt/technical-writer](https://github.com/riekelt/technical-writer) |
 | `e2e-testing-patterns` | [wshobson/agents](https://github.com/wshobson/agents) |
 | `entry-point-analyzer` | [trailofbits/skills](https://github.com/trailofbits/skills) |
 | `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) |
